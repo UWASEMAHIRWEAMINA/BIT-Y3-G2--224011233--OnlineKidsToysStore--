@@ -33,3 +33,6 @@ Customer: john@example.com / Customer@123
 
 ## Security
 password_hash, password_verify, PDO prepared statements, CSRF tokens, session regeneration, RBAC, transactions.
+
+DEMO VIDEO
+()
